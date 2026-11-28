@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clarity Consultants | Website Navigation Proposal</title>
+<style>
+:root{--navy:#192D4E;--cream:#FBF9E4;--yellow:#F1D637;--aqua:#BCE0DE;--ink:#233247;--muted:#687789;--line:#e4e5dc;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{margin:0;background:#f0f1ed;color:var(--ink);font-family:Arial,sans-serif}
+.topbar{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;padding:13px clamp(16px,5vw,64px);display:flex;align-items:center;justify-content:center;gap:clamp(18px,4vw,54px);box-shadow:0 4px 18px #192d4e22}
+.topbar nav{display:flex;align-items:center;gap:clamp(14px,2.5vw,30px);flex-wrap:wrap;justify-content:center}
+.topbar a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;white-space:nowrap}
+.topbar a:hover{color:var(--yellow)}
+.topbar .header-cta{background:var(--yellow);color:var(--navy);padding:11px 16px;border-radius:5px}
+.topbar .header-contact{border:1px solid #fff;padding:10px 16px;border-radius:5px}
+.progress{position:fixed;top:0;left:0;height:4px;width:0;background:var(--yellow);z-index:30}
+main{max-width:1120px;margin:0 auto;padding:34px 18px 80px}
+section{background:var(--cream);border-radius:14px;margin:0 0 28px;padding:clamp(28px,5vw,64px);min-height:390px;box-shadow:0 12px 35px #192d4e12;scroll-margin-top:88px}
+section.dark{background:var(--navy);color:#fff}
+.kicker{font-size:11px;letter-spacing:.17em;text-transform:uppercase;color:#527d80;font-weight:800;margin-bottom:18px}
+.dark .kicker{color:var(--aqua)}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(38px,6vw,70px);line-height:1.04;letter-spacing:-.04em;color:var(--navy);max-width:850px;margin-bottom:22px}
+.dark h1{color:#fff}
+h2{font-size:clamp(28px,4vw,44px);line-height:1.12;color:var(--navy);letter-spacing:-.03em;margin-bottom:16px}
+.dark h2{color:#fff}
+h3{font-size:18px;color:var(--navy);margin-bottom:10px}
+p{line-height:1.65}
+.lead{font-size:clamp(16px,2vw,20px);color:var(--muted);max-width:790px}
+.dark .lead{color:#dce6ee}
+.nav-preview{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(18px,3vw,42px);background:#263e60;border-radius:8px;padding:13px 18px;margin-top:35px;color:#fff;min-height:66px}
+.nav-preview .logo{justify-self:start;font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--cream);white-space:nowrap}
+.nav-preview .menu-links{display:flex;align-items:center;justify-content:center;gap:clamp(13px,2vw,24px);flex-wrap:wrap}
+.nav-preview .actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.nav-preview span{font-size:11px;font-weight:700;color:#fff;white-space:nowrap}
+.nav-preview .separator{display:none}
+.nav-preview .cta{color:var(--navy);background:var(--yellow);padding:11px 15px;border-radius:5px}
+.nav-preview .contact{color:var(--cream);border:1px solid #bce0de;padding:10px 15px;border-radius:5px}
+.book-menu{position:relative}
+.nav-preview .book-trigger{display:inline-flex;align-items:center;gap:5px;color:#fff!important;background:transparent!important;padding:0!important;border:0!important;border-radius:0!important;cursor:pointer;white-space:nowrap}.nav-preview .book-trigger span{display:inline;color:#fff!important;background:transparent!important;padding:0!important;border:0!important;font-size:9px;line-height:1}
+.book-options{display:none;position:absolute;top:calc(100% + 8px);right:0;min-width:190px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 10px 24px #192d4e24;padding:7px;z-index:5}
+.book-options span{display:block;color:var(--navy);padding:10px 12px;border-radius:5px;font-size:12px;white-space:nowrap}
+.book-options span:hover{background:var(--cream)}
+.book-menu:hover .book-options,.book-menu:focus-within .book-options{display:block}
+.support-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:25px}
+.support-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:23px}
+.support-card h3{margin-bottom:12px}
+.support-card ul{margin:0;padding-left:20px;line-height:2}
+.support-card .subline{font-size:13px;color:var(--muted);margin:12px 0 0;line-height:1.5}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:25px}
+.card,.panel{background:#ffffffbd;border:1px solid var(--line);border-radius:10px;padding:22px}
+.card .num{font-size:11px;color:#527d80;font-weight:800}
+.card h3{margin:8px 0}
+.card p{font-size:14px;color:var(--muted);margin:0}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:25px}
+.flow-item{background:#fff;border:1px solid var(--line);border-radius:9px;padding:18px 12px;text-align:center;color:var(--navy);font-size:13px;font-weight:800}
+.flow-item:nth-child(n+3){background:var(--aqua)}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}
+.panel{padding:25px}
+.panel ul{margin:12px 0 0;padding-left:20px;line-height:2}
+.label{display:inline-block;background:var(--navy);color:#fff;padding:12px 18px;border-radius:6px;font-weight:800;margin:10px 0 18px}
+.service-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:12px}
+.service{background:#fff;border:1px solid var(--line);border-radius:9px;padding:18px}
+.service h3{margin-bottom:7px}
+.service p{font-size:13px;color:var(--muted);margin:0}
+.slug-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px}
+.slug-card{background:#fff;border:1px solid var(--line);border-radius:9px;padding:20px}
+.slug-card h3{font-size:15px}
+.slug-card p{font-family:Consolas,monospace;font-size:13px;line-height:1.9;overflow-wrap:anywhere;color:#263e60;margin:0}
+.final-menu{font-size:clamp(18px,2.8vw,32px);font-weight:800;line-height:1.35;white-space:nowrap;margin:26px 0}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.actions span{padding:14px 20px;border-radius:8px;background:#263e60;color:var(--yellow);font-weight:800;font-size:13px}
+.actions span:last-child{background:var(--aqua);color:var(--navy)}
+.section-foot{border-top:1px solid #dfe2d9;margin-top:35px;padding-top:15px;color:#8a9298;font-size:10px;font-weight:800;letter-spacing:.1em;display:flex;justify-content:space-between}
+.dark .section-foot{border-color:#40516b;color:#b9c9d5}
+@media(max-width:700px){.book-options{right:50%;transform:translateX(50%)}.support-grid{grid-template-columns:1fr}.nav-preview{grid-template-columns:1fr;justify-items:center;text-align:center;gap:13px}.nav-preview .logo,.nav-preview .actions{justify-self:center;justify-content:center}.nav-preview .menu-links{gap:15px}.grid,.columns,.service-grid{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.slug-grid{grid-template-columns:1fr}section{min-height:0}}
+@media print{body{background:#fff}.topbar,.progress{display:none}main{padding:0;max-width:none}section{box-shadow:none;border-radius:0;break-after:page;margin:0;min-height:95vh}}
+</style>
+</head>
+<body>
+
+<main>
+<section class="dark" id="overview">
+  <div class="kicker">Website navigation proposal</div>
+  <h1>A clearer website menu for Clarity Consultants</h1>
+  <p class="lead">A proposed navigation structure that groups services, resources, company information and blog content into clear sections.</p>
+  <div class="nav-preview">
+    <span class="logo">CLARITY CONSULTANTS</span>
+    <div class="menu-links">
+      <span>SERVICES</span>
+      <span>SHOP</span>
+      <span>ABOUT</span>
+      <span>BLOGS</span>
+      <span>BOOK</span>
+    </div>
+    <div class="actions">
+      <span class="contact">CONTACT</span>
+    </div>
+  </div>
+  <div class="section-foot"><span>CLARITY CONSULTANTS</span><span>01 / 07</span></div>
+</section>
+
+<section id="menu">
+  <div class="kicker">01 / Proposed structure</div>
+  <h2>Menu at a glance</h2>
+  <p class="lead">Keep the main navigation short. Include Book as a standard dropdown item alongside Services, Shop, About and Blogs. Keep Contact as the only header CTA.</p>
+  <div class="grid">
+    <article class="card"><span class="num">01</span><h3>Services</h3><p>One clear services area for Work With Me, including growth planning and implementation support.</p></article>
+    <article class="card"><span class="num">02</span><h3>Shop</h3><p>A direct link to products and resources.</p></article>
+    <article class="card"><span class="num">03</span><h3>About</h3><p>About Me, Events and Privacy Policy.</p></article>
+    <article class="card"><span class="num">04</span><h3>Blogs</h3><p>Blog articles and The Growth Hub.</p></article>
+  </div>
+  <div class="section-foot"><span>PROPOSED MENU</span><span>02 / 07</span></div>
+</section>
+
+<section id="structure">
+  <div class="kicker">02 / Top-level navigation</div>
+  <h2>Keep the main menu simple</h2>
+  <p class="lead">Visitors can quickly understand the main sections, with Book included as a standard menu item and Contact kept as the visible call to action.</p>
+  <div class="flow">
+    <div class="flow-item">Services</div><div class="flow-item">Shop</div><div class="flow-item">About</div><div class="flow-item">Blogs</div><div class="flow-item">Book</div>
+  </div>
+  <div class="columns">
+    <div class="panel"><h3>Main menu</h3><ul><li>Services</li><li>Shop</li><li>About</li><li>Blogs</li><li>Book</li></ul></div>
+    <div class="panel"><h3>Header CTA</h3><ul><li><strong>Contact</strong> as the only visible CTA button</li></ul></div>
+  </div>
+  <div class="section-foot"><span>TOP-LEVEL MENU</span><span>03 / 07</span></div>
+</section>
+
+<section id="services">
+  <div class="kicker">03 / Services dropdown</div>
+  <h2>Group service pages by purpose</h2>
+  <p class="lead">Use two clear groups inside Services so visitors can find the right type of support.</p>
+  <div class="panel">
+    <div class="label">WORK WITH ME</div>
+    <p class="lead" style="font-size:15px;margin-bottom:16px">I have grouped the growth roadmap and hands-on support under Work With Me, as they are part of the same service journey.</p>
+    <div class="service-grid">
+      <div class="service"><h3>Business Growth Health Check</h3><p>A focused review of business growth.</p></div>
+      <div class="service"><h3>LinkedIn for Business</h3><p>Support for business use of LinkedIn.</p></div>
+      <div class="service"><h3>Growth Strategy Session</h3><p>A session focused on growth planning.</p></div>
+      <div class="service"><h3>Growth Accountability</h3><p>Ongoing support and accountability.</p></div>
+      <div class="service"><h3>Roadmap Action Day</h3><p>A focused day to put the growth plan into action.</p></div>
+      <div class="service"><h3>Implementation Support</h3><p>Practical help with putting agreed actions into practice.</p></div>
+      <div class="service"><h3>Growth Roadmap Review Session</h3><p>A review of progress, priorities and next steps.</p></div>
+    </div>
+  </div>
+  <div class="section-foot"><span>SERVICES DROPDOWN</span><span>04 / 07</span></div>
+</section>
+
+<section id="pages">
+  <div class="kicker">04 / Supporting pages and actions</div>
+  <h2>Give every page a clear home</h2>
+  <div class="support-grid">
+    <article class="support-card">
+      <h3>Shop</h3>
+      <ul><li>Shop</li></ul>
+      <p class="subline">Keep products and paid resources together in one place.</p>
+    </article>
+    <article class="support-card">
+      <h3>About</h3>
+      <ul><li>About Me</li><li>Events</li><li>Privacy Policy</li></ul>
+      <p class="subline">Company information, updates and important policy details.</p>
+    </article>
+    <article class="support-card">
+      <h3>Blogs</h3>
+      <ul><li>Blog</li><li>The Growth Hub</li></ul>
+      <p class="subline">Helpful articles and practical business growth content.</p>
+    </article>
+    <article class="support-card">
+      <h3>Header actions</h3>
+      <ul><li><strong>Book</strong> dropdown</li><li>The Growth Compass</li><li>Work With Me</li><li><strong>Contact</strong> CTA button</li></ul>
+      <p class="subline">When visitors open the Book dropdown, they can select The Growth Compass and continue to book it. Contact stays visible in the header.</p>
+    </article>
+  </div>
+  <div class="section-foot"><span>SUPPORTING PAGES</span><span>05 / 07</span></div>
+</section>
+
+<section id="slugs">
+  <div class="kicker">05 / URL slug inspiration</div>
+  <h2>Suggested page slug references</h2>
+  <p class="lead">These are based on existing site URL patterns and are shown as slugs only. Confirm each slug before publishing.</p>
+  <div class="slug-grid">
+    <div class="slug-card"><h3>Work With Me</h3><p>/workwithme<br>/businessgrowthhealthcheck<br>/linkedinforbusiness<br>/growthstrategysession<br>/growthaccountability<br>/roadmapactionday<br>/implementationsupport<br>/growthroadmapreviewsession</p></div>
+    <div class="slug-card"><h3>Other pages</h3><p>/shop<br>/aboutus<br>/events<br>/general-4</p></div>
+    <div class="slug-card"><h3>Blogs and Book options</h3><p>/blog<br>/thegrowthhub<br>/thegrowthcompass<br>/workwithme<br>/contact</p></div>
+  </div>
+  <div class="section-foot"><span>SLUG REFERENCES</span><span>06 / 07</span></div>
+</section>
+
+<section class="dark" id="final">
+  <div class="kicker">06 / Final proposed menu</div>
+  <h2>Recommended navigation layout</h2>
+  <div class="final-menu">Services　 |　 Shop　 |　 About　 |　 Blogs　 |　 Book</div>
+  <p class="lead" style="margin-top:30px">Services contains one combined Work With Me area, including growth planning and implementation support. The Book dropdown contains The Growth Compass and Work With Me. Shop, About and Blogs remain separate menu sections.</p>
+  <div class="section-foot"><span>CLARITY CONSULTANTS</span><span>07 / 07</span></div>
+</section>
+</main>
+<script></script>
+</body>
+</html>
