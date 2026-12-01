@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angels Cars Homepage Wireframe</title>
+<style>
+:root{--ink:#111;--line:#111;--muted:#eee;--soft:#f7f7f7}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.58}
+main{max-width:1160px;margin:auto;padding:32px 24px 70px}
+section{padding:64px 0;border-bottom:2px solid var(--line)}
+h1,h2,h3,h4,p{margin-top:0}
+h1{font-size:clamp(38px,5.2vw,62px);line-height:1.08;letter-spacing:-1.5px;margin-bottom:22px}
+h2{font-size:clamp(28px,3.5vw,42px);line-height:1.14;letter-spacing:-.7px;margin-bottom:20px}
+h3{font-size:20px;line-height:1.25;margin-bottom:12px}
+h4{font-size:17px;margin-bottom:10px}
+p{margin-bottom:16px}
+a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.eyebrow{font-weight:700;text-transform:none;margin-bottom:14px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:42px;align-items:center;padding-top:35px}
+.hero-copy{max-width:650px}
+.media{border:2px dashed #777;background:#fafafa;min-height:310px;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;color:#555;font-weight:700;letter-spacing:.04em}
+.media.small{min-height:150px}
+.media.medium{min-height:220px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.cta{display:inline-flex;align-items:center;justify-content:center;border:2px solid #111;background:#111;color:white;text-decoration:none;padding:12px 20px;font-weight:700;min-height:48px}
+.cta.secondary{background:white;color:#111}
+.section-intro{max-width:790px}
+.center{text-align:center}
+.center .section-intro{margin-inline:auto}
+.logo-panel{border:2px solid #111;padding:30px;min-height:130px;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
+.split.reverse .media{order:2}
+.grid{display:grid;gap:18px}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{border:2px solid #111;padding:22px;min-width:0}
+.card p:last-child{margin-bottom:0}
+.service-card{display:flex;flex-direction:column;gap:8px}
+.service-card details{margin-top:auto}
+.service-card summary,.step summary,.faq summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:13px 0;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:23px;line-height:1;flex:0 0 auto}
+details[open]>summary:after{content:"−"}
+.accordion-panel{padding:0 30px 12px 0}
+.service-card .accordion-panel{padding-top:4px}
+.vehicle-band{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.benefit-list{padding-left:22px;margin:20px 0}
+.benefit-list li{padding:4px 0}
+.area-list{columns:2;column-gap:35px;padding-left:22px}
+.area-list li{break-inside:avoid;padding:3px 0}
+.steps{border-top:1px solid #111}
+.step{border-bottom:1px solid #111;padding:0 4px}
+.step summary{padding:20px 0}
+.step summary .step-no{min-width:88px}
+.step summary .step-title{flex:1}
+.cta-panel{border:2px solid #111;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+.faq-list{border-top:2px solid #111}
+.faq{border-bottom:1px solid #111;padding:0 4px}
+.faq summary{font-size:18px;padding:19px 0}
+.faq .accordion-panel{padding-bottom:15px}
+.final-copy{max-width:780px}
+.small-gap{margin-top:16px}
+@media(max-width:850px){.grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{gap:25px}.cta-panel{align-items:flex-start;flex-direction:column}}
+@media(max-width:640px){main{padding:18px 15px 45px}section{padding:42px 0}.hero,.split,.vehicle-band{grid-template-columns:1fr}.hero .media{min-height:220px}.grid-2,.grid-3,.grid-4{grid-template-columns:1fr}.area-list{columns:1}.split.reverse .media{order:0}.actions{flex-direction:column}.cta{width:100%}.media{min-height:200px}.cta-panel{padding:24px}}
+/* Editor controls are separate from the represented page */
+.editor-toolbar{position:fixed;right:18px;bottom:18px;z-index:1000;display:flex;gap:8px;padding:10px;background:#fff;border:2px solid #111}
+.editor-toolbar button{border:1px solid #111;background:#111;color:#fff;padding:10px 13px;font-weight:700;cursor:pointer}
+.editor-toolbar button.secondary{background:#fff;color:#111}
+body.edit-mode [data-copy-editable]{outline:1px dashed #777;outline-offset:3px}
+body.edit-mode [data-copy-editable]:focus{outline:2px solid #111}
+@media(max-width:480px){.editor-toolbar{left:10px;right:10px;bottom:10px;justify-content:center}.editor-toolbar button{flex:1}}
+</style>
+
+</head>
+<body>
+
+<main id="page-content">
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Angels Cars, Your Travel Partner</p>
+    <h1>Struggling To Find Reliable Rides? Book Our London Minicab Service</h1>
+    <p>Book your <strong>minicab service</strong> with Angels Cars for local journeys, airport transfers and business travel across London and surrounding areas.</p>
+    <div class="actions">
+      <a class="cta" href="#">Book Your Journey</a>
+      <a class="cta secondary" href="#">Get A Quote</a>
+    </div>
+  </div>
+  <div class="media" aria-label="Image placeholder">IMAGE PLACEHOLDER</div>
+</section>
+
+<section class="center">
+  <div class="section-intro">
+    <h2>Proud To Work With Businesses And Trusted Partners</h2>
+  </div>
+  <div class="logo-panel">[Display verified client and partner logos]</div>
+</section>
+
+<section>
+  <div class="split">
+    <div>
+      <p class="eyebrow">Your Journey Matters</p>
+      <h2>A London Minicab Company With Years Of Experience</h2>
+      <p>At Angels Cars, we've been helping people travel across London and surrounding areas since 2005. From everyday journeys to airport pickups, we make <strong>booking a minicab in London</strong> simple with convenient booking options and vehicles for different travel needs.</p>
+      <p>We understand that you need more than just a car. You want a professional driver, clear booking information and updates about your journey. That's why our <strong>local cab service</strong> focuses on making every booking easier to manage.</p>
+    </div>
+    <div class="media medium" aria-label="Image placeholder">IMAGE PLACEHOLDER</div>
+  </div>
+</section>
+
+<section>
+  <div class="split reverse">
+    <div>
+      <h2>Need Reliable Transport Across London?</h2>
+      <p>Tell us where you're going and when you need to travel. We'll help you arrange a vehicle with our <strong>cab service london</strong> for local trips, airport journeys and business travel.</p>
+      <div class="actions"><a class="cta" href="#">Book With Angels Cars</a></div>
+    </div>
+    <div class="media medium" aria-label="Image placeholder">IMAGE PLACEHOLDER</div>
+  </div>
+</section>
+
+<section>
+  <div class="section-intro">
+    <p class="eyebrow">Transport For Every Journey</p>
+    <h2>Find The Right Minicab Service For Your Next Trip</h2>
+    <p>At Angels Cars, we offer different <strong>transport services in London</strong> to help you plan local journeys, airport travel, business trips and more.</p>
+  </div>
+  <div class="grid grid-3 small-gap">
+    <article class="card service-card">
+      <details><summary><span class="accordion-title">Minicab Services</span></summary><div class="accordion-panel"><p>Need <strong>mini cabs in London</strong> for your next journey? Book with us for everyday travel, appointments, shopping trips and destinations across London.</p></div></details>
+    </article>
+    <article class="card service-card">
+      <details><summary><span class="accordion-title">Chauffeur Services</span></summary><div class="accordion-panel"><p>Our <a href="https://angelscars.co.uk/chauffeur"><strong>professional chauffeur service</strong></a> provides executive travel for business meetings, special occasions and journeys where you prefer a premium vehicle.</p></div></details>
+    </article>
+    <article class="card service-card">
+      <details><summary><span class="accordion-title">Airport Transfers</span></summary><div class="accordion-panel"><p>Book <a href="https://angelscars.co.uk/airport-transfers"><strong>airport transfers London</strong></a> with advance arrangements, flight monitoring and pickup coordination for journeys to and from London's airports.</p></div></details>
+    </article>
+    <article class="card service-card">
+      <details><summary><span class="accordion-title">Seaport Transfers</span></summary><div class="accordion-panel"><p>Our <a href="https://angelscars.co.uk/seaport-transfers"><strong>seaport transfer service</strong></a> helps you arrange transport to and from cruise terminals and other seaport destinations.</p></div></details>
+    </article>
+    <article class="card service-card">
+      <details><summary><span class="accordion-title">Long-Distance Transfers</span></summary><div class="accordion-panel"><p>Planning a journey outside London? Arrange long-distance private hire for travel to other cities and destinations across the UK.</p></div></details>
+    </article>
+    <article class="card service-card">
+      <details><summary><span class="accordion-title">Events</span></summary><div class="accordion-panel"><p>Our <a href="https://angelscars.co.uk/events"><strong>event transportation service</strong></a> helps you arrange passenger transport for conferences, corporate gatherings, celebrations and other special occasions.</p></div></details>
+    </article>
+    <article class="card service-card">
+      <details><summary><span class="accordion-title">Courier Service</span></summary><div class="accordion-panel"><p>Need an item collected and delivered? Our <a href="https://angelscars.co.uk/courier-service"><strong>Courier service</strong></a> supports delivery requirements for customers and businesses. Contact us to discuss available arrangements.</p></div></details>
+    </article>
+    <article class="card service-card">
+      <details><summary><span class="accordion-title">Food Service Delivery</span></summary><div class="accordion-panel"><p>Our <a href="https://angelscars.co.uk/food-service-delivery"><strong>Food Delivery Service in London</strong></a> supports food delivery requirements for businesses and customers. Speak with our team about your delivery needs.</p></div></details>
+    </article>
+    <article class="card service-card">
+      <details><summary><span class="accordion-title">Business Travel</span></summary><div class="accordion-panel"><p>Our <a href="https://angelscars.co.uk/business-travel"><strong>business travel services</strong></a> help companies arrange transport for employees, visitors and business guests. We also offer corporate account facilities for business customers.</p></div></details>
+    </article>
+  </div>
+  <div class="actions"><a class="cta secondary" href="#">Explore Our Services</a></div>
+</section>
+
+<section>
+  <div class="vehicle-band">
+    <div>
+      <p class="eyebrow">Find Your Ideal Vehicle</p>
+      <h2>Your Affordable Minicab Service Starts With The Right Vehicle</h2>
+      <p>At Angels Cars, our <strong>London minicab service</strong> offers different vehicle categories to suit your passenger numbers, luggage requirements and travel plans.</p>
+      <div class="actions">
+        <a class="cta secondary" href="#">View Our Vehicles</a>
+        <a class="cta" href="#">Book Your Car</a>
+      </div>
+    </div>
+    <div class="media" aria-label="Image placeholder">IMAGE PLACEHOLDER</div>
+  </div>
+</section>
+
+<section>
+  <div class="split">
+    <div>
+      <p class="eyebrow">Travel With Angels Cars</p>
+      <h2>Why Choose Our Local Cab Service Across London</h2>
+      <p>At Angels Cars, we understand that you need more than a vehicle. You want to know your booking is confirmed, have the right car for your journey and receive updates before pickup. That's why we make it straightforward to <strong>book minicab London</strong> journeys, with practical vehicle choices, convenient booking methods and competitive fares through our <strong>cheap cab service london</strong>.</p>
+    </div>
+    <div class="card">
+      <ul class="benefit-list">
+        <li>Operating as a London private hire company since 2005</li>
+        <li>24-hour booking availability throughout the year</li>
+        <li>Online, telephone and mobile app booking options</li>
+        <li>Driver details and vehicle arrival notifications</li>
+        <li>Different vehicles for individuals and larger groups</li>
+        <li>Flight monitoring for pre-booked airport pickups</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="split reverse">
+    <div>
+      <p class="eyebrow">Local Travel Made Easier</p>
+      <h2>Minicab Services Across London And Beyond</h2>
+      <p>At Angels Cars, we arrange journeys across London, Greater London and surrounding areas. From local pickups and everyday travel to airport transfers and longer trips, our <strong>London cab service</strong> helps you arrange transport for different destinations. Contact us with your pickup and drop-off details to check availability.</p>
+    </div>
+    <div class="media medium" aria-label="Image placeholder">IMAGE PLACEHOLDER</div>
+  </div>
+  <div class="grid grid-2 small-gap">
+    <div>
+      <h3>Our Service Areas</h3>
+      <ul class="area-list">
+        <li>Central London</li>
+        <li>West London</li>
+        <li>North London</li>
+        <li>South London</li>
+        <li>East London</li>
+        <li>Greater London</li>
+        <li>Surrounding Home Counties</li>
+      </ul>
+    </div>
+    <div class="card">
+      <p>Looking for <strong>cabs to London</strong> from a nearby town or surrounding area? Get in touch with our team to check your route and arrange your journey.</p>
+      <div class="actions">
+        <a class="cta secondary" href="#">Check Your Pickup Area</a>
+        <a class="cta" href="#">Get A Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-intro">
+    <p class="eyebrow">Book In Four Simple Steps</p>
+    <h2>From Booking To Pickup With Our Online Minicab Service</h2>
+    <p>Arranging your journey with Angels Cars takes just a few simple steps. From sharing your pickup details to choosing your vehicle and confirming your booking, we'll guide you through the process so you know what to expect before travelling.</p>
+  </div>
+  <div class="steps small-gap">
+    <details class="step"><summary><span class="step-no">Step 1</span><span class="step-title">Tell Us About Your Journey</span></summary><div class="accordion-panel"><p>Share your pickup location, destination, travel date and preferred time. Booking through our <strong>online minicab service</strong> makes it easy to provide your details. For airport transfers, include your flight information so we can arrange the relevant pickup details.</p></div></details>
+    <details class="step"><summary><span class="step-no">Step 2</span><span class="step-title">Select Your Preferred Vehicle</span></summary><div class="accordion-panel"><p>Choose a vehicle based on your passenger numbers and luggage. Our options include standard cars, estate vehicles, MPVs, minibuses and executive cars. We'll help you find the <strong>right minicab service</strong> for individual journeys, family trips and group travel.</p></div></details>
+    <details class="step"><summary><span class="step-no">Step 3</span><span class="step-title">Confirm Your Booking Details</span></summary><div class="accordion-panel"><p>Review your journey information and confirm your booking through an available booking method. We aim to make every booking part of an <strong>affordable minicab service</strong>, with clear details about your journey, driver and vehicle.</p></div></details>
+    <details class="step"><summary><span class="step-no">Step 4</span><span class="step-title">Keep Track Of Your Driver</span></summary><div class="accordion-panel"><p>Use our mobile app to track your driver's location and check their arrival time. We'll also send you an arrival notification, so you can stay informed throughout your booking with <strong>London's trusted minicab service</strong>.</p></div></details>
+  </div>
+</section>
+
+<section>
+  <div class="cta-panel">
+    <div class="final-copy">
+      <h2>Book Your Next Journey With London's Trusted Minicab Service</h2>
+      <p>Got a journey coming up? Share your pickup and destination details with Angels Cars and find out how our <strong>best London minicab service</strong> can make booking easier.</p>
+    </div>
+    <a class="cta" href="#">Get Your Quote</a>
+  </div>
+</section>
+
+<section>
+  <div class="section-intro">
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="faq-list">
+    <details class="faq"><summary>How can I book a minicab near me with Angels Cars?</summary><div class="accordion-panel"><p>You can book through our website, mobile app or telephone. Enter your pickup location, destination, travel date and preferred time, then select an available vehicle. Request a quote before confirming your journey and experience our <strong>best London minicab service</strong>.</p></div></details>
+    <details class="faq"><summary>Is your minicab service available 24 hours a day?</summary><div class="accordion-panel"><p>Yes, we offer a 24-hour booking service throughout the year through our <strong>London premier minicab service</strong>. You can arrange transport for early airport departures, late-night journeys and other travel plans.</p></div></details>
+    <details class="faq"><summary>What is the difference between a minicab and a taxi?</summary><div class="accordion-panel"><p>A minicab is a private hire vehicle that must be booked through an operator in advance. Unlike a taxi, you cannot normally stop a minicab in the street or hire one from a taxi rank. We provide pre-booked private hire journeys across London.</p></div></details>
+    <details class="faq"><summary>Does Angels Cars offer cheap minicab services without compromising on quality?</summary><div class="accordion-panel"><p>We aim to offer competitive fares alongside convenient booking options, different vehicle choices and clear journey information. If you're comparing <strong>cheap cabs London</strong> options or looking for <strong>cheap airport transfers London</strong>, contact us for a quote based on your pickup location, destination and vehicle requirements.</p></div></details>
+    <details class="faq"><summary>Which areas does your local minicab company cover?</summary><div class="accordion-panel"><p>We arrange journeys across London, Greater London and surrounding areas, including destinations in the Home Counties. Our <strong>Comprehensive local minicab</strong> service supports everyday journeys, airport pickups and longer trips. We also arrange <strong>airport transfers London</strong> passengers can book in advance. Contact us to check your location.</p></div></details>
+    <details class="faq"><summary>Are Angels Cars drivers licensed and insured?</summary><div class="accordion-panel"><p>Our <strong>London minicab</strong> service follows the relevant private hire requirements for drivers and vehicles. We understand that knowing who is driving you matters. If you have questions about driver credentials or vehicle documentation, please contact our team before confirming your booking.</p></div></details>
+    <details class="faq"><summary>Do you offer both short-distance and long-distance journeys?</summary><div class="accordion-panel"><p>Yes, we arrange local journeys across London and longer-distance transfers outside the capital. Our <strong>cab services in London UK</strong> also cover transport for weddings, tours, school runs and student transfers, international travel arrangements, removals and journeys organised through travel agents. Contact us to discuss your requirements.</p></div></details>
+    <details class="faq"><summary>Can I request a specific type of vehicle when booking with Angels Cars?</summary><div class="accordion-panel"><p>Yes, you can select from available vehicle categories based on passenger numbers and luggage requirements. Options include standard cars, estate vehicles, MPVs, minibuses and executive cars. We also operate as a <strong>Minicab Company for Courier Service</strong>, supporting customers with additional transport and delivery requirements.</p></div></details>
+  </div>
+</section>
+
+<section>
+  <div class="cta-panel">
+    <div class="final-copy">
+      <h2>Let's Get Your Next Journey Planned</h2>
+      <p>From local minicab bookings to airport transfers and business travel, we're here to help you arrange your transport. Share your journey details and book with Angels Cars today.</p>
+    </div>
+    <div class="actions">
+      <a class="cta" href="#">Book Your Minicab</a>
+      <a class="cta secondary" href="#">Contact Our Team</a>
+    </div>
+  </div>
+</section>
+</main>
+
+
+</body></html>
